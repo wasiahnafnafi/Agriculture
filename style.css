@@ -1,0 +1,16 @@
+.farming-guide{
+    background-color: rgb(251, 247, 232);
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+.card-color{
+    background-color: #e1e5b1;
+   
+}
+.text-color{
+    color: green;
+}
